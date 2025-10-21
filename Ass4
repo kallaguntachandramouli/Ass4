@@ -1,0 +1,30 @@
+Question1
+package printing;
+
+public class sum {
+	public static void main(String[] args) {
+		int[] array = {10 , 29 , 38 , 40 , 55};
+		int sum = 0;
+		for ( int num : array) 
+			sum += num ;
+			System.out.println("sum: " + sum);
+		
+	}
+
+}
+ 
+Question 2
+package sumarray;
+
+public class Reversearry {
+	public static void main(String[] args){
+		int[] a = {14 , 27 , 37 , 48 , 57};
+		System.out.print("Reversed array: ");	
+		for (int i = a.length - 1; i >= 0; i--) {
+			System.out.print(a[i] + " ");
+		}
+		
+	}
+
+}
+
